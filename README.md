@@ -88,6 +88,10 @@ python starter/oneshot.py
 
 # 3. score it on the check tests
 python harness/score.py runs/oneshot --suite check
+
+# 4. once your Reflexion agent has written runs/reflexion/: score it and see your level
+python harness/score.py runs/reflexion --suite check
+python harness/levels.py          # Level 1 is the minimum delivery
 ```
 
 Then open [`starter/reflexion_graph.py`](starter/reflexion_graph.py) and fill in the TODOs.

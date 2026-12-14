@@ -27,6 +27,17 @@
 4. **3 tasks it still fails**, and why you think so.
 5. **What you tried that did not help.**
 
+## Levels
+
+| Level | Name | You need |
+|:--|:--|:--|
+| **1** | A working Reflexion loop (**minimum delivery**) | one-shot and Reflexion both run on all 20 tasks and scored; Reflexion solves at least 15 of 20 on the check tests; traces for 3 tasks in `submission/traces/` |
+| **2** | Reflexion that beats one-shot | Reflexion solves at least 18 of 20 on the check tests (beating the 17 baseline) and more than your one-shot; `submission/REPORT.md` with the average of 3 runs; mentors confirm it also beats one-shot on the private tests |
+
+`python harness/levels.py` prints every check and your level.
+
+State the level your final run reaches in your report (`runs/level.json`).
+
 ## How you are graded
 
 | Area | Weight |

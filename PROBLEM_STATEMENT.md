@@ -49,7 +49,14 @@ With `gpt-4o-mini`, tasks fully solved out of 20:
 
 LLM output varies: another one-shot run solved only 11 tasks across all tests. **Run each approach 3 times and report the average**, not your best run.
 
-**Your target: beat 17 / 20 on the check tests** with the same kind of model, gain on the private tests too, and explain what made the difference.
+**Your target is a level.** Level 1 (the minimum delivery) is a working Reflexion loop; Level 2 beats one-shot and the 17 / 20 baseline, and explains what made the difference.
+
+| Level | Name | You need |
+|:--|:--|:--|
+| **1** | A working Reflexion loop (**minimum delivery**) | one-shot and Reflexion both run on all 20 tasks and scored; Reflexion solves at least 15 of 20 on the check tests; traces for 3 tasks in `submission/traces/` |
+| **2** | Reflexion that beats one-shot | Reflexion solves at least 18 of 20 on the check tests (beating the 17 baseline) and more than your one-shot; `submission/REPORT.md` with the average of 3 runs; mentors confirm it also beats one-shot on the private tests |
+
+`python harness/levels.py` prints every check and your level.
 
 ## 6. Must-haves
 
